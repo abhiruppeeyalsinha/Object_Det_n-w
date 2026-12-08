@@ -1,0 +1,1744 @@
+Test Running Time - 07-12-2026 08:44:15
+
+Software Details  : 07/12/26 V01.01.04
+Software Checksum : 0x4A7A
+Config data loaded successfully...
+Successfully Opened IR Video Stream...
+Successfully Opened EO Video Stream...
+Video Processing Started...
+
+Dropping VideoFrames because inference is slow...
+Total Process Time - 111.095 ms
+Sent Target Data to C4I : L:11
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Total Process Time - 14.9006 ms
+Total Process Time - 9.96365 ms
+Total Process Time - 13.7497 ms
+Sent Video Data to C4I : L:25867 F:0 PC:1 PN:1
+
+Sent Target Data to C4I : L:11
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:27559 F:1 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:65 W:17 H:9 Conf:96%
+Total Process Time - 17.3688 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:28322 F:2 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:65 W:17 H:9 Conf:96%
+Total Process Time - 10.9219 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:28302 F:3 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 13.0029 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:28130 F:4 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:8 Conf:96%
+Total Process Time - 11.9891 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:28124 F:5 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 9.93673 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:28054 F:6 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 12.1785 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:28246 F:7 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 12.5576 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:31615 F:8 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:8 Conf:96%
+Total Process Time - 10.5294 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:34422 F:9 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 11.007 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:33817 F:10 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 11.3075 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:33402 F:11 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 10.257 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:33410 F:12 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 11.6549 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:33131 F:13 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 10.2387 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:32746 F:14 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:66 W:14 H:8 Conf:96%
+Total Process Time - 10.0449 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:32488 F:15 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:66 W:14 H:8 Conf:96%
+Total Process Time - 10.608 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:32523 F:16 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 11.2279 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:32404 F:17 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 11.1072 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:32436 F:18 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:66 W:14 H:8 Conf:96%
+Total Process Time - 14.677 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:32373 F:19 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:66 W:14 H:8 Conf:96%
+Total Process Time - 11.4765 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:32375 F:20 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:66 W:14 H:8 Conf:96%
+Total Process Time - 10.2194 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:33469 F:21 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 10.9483 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:33203 F:22 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 11.2356 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:33231 F:23 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 13.7252 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:33077 F:24 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 16.3197 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:33080 F:25 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:17 H:9 Conf:96%
+Total Process Time - 13.4349 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:33114 F:26 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:17 H:9 Conf:96%
+Total Process Time - 15.6054 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:33083 F:27 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 11.7432 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:33092 F:28 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 16.2822 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:29 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:17 H:9 Conf:96%
+Total Process Time - 12.9991 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:30 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:17 H:9 Conf:96%
+Total Process Time - 16.9329 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:31 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 13.8314 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:32 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 10.7632 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:33 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 11.5517 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:34 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 12.5331 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:35 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:17 H:9 Conf:96%
+Total Process Time - 14.3705 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:36 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:17 H:9 Conf:96%
+Total Process Time - 12.8078 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:37 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 13.4134 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:38 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 14.0779 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:39 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 13.2739 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:40 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 13.5197 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:41 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 12.6722 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:42 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 15.5682 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:43 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 13.3045 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:44 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 12.9221 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:45 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 14.214 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:46 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 11.9014 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:47 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 11.1726 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:48 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 12.481 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:49 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 11.5308 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:50 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 17.4891 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:51 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 14.4319 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:52 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 15.4268 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:53 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 20.2218 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:54 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 14.4797 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:55 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 12.5313 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:56 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 12.4962 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:57 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 10.5339 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:58 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 14.3501 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:59 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 16.8392 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:60 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 18.3265 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:61 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 17.4768 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:62 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 18.7145 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:63 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 18.1688 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:64 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 17.397 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:65 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 17.0371 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:66 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:66 W:18 H:10 Conf:96%
+Total Process Time - 20.1706 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:67 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 23.7063 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:68 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 19.3471 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:69 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:66 W:18 H:10 Conf:96%
+Total Process Time - 20.8913 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:70 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:66 W:18 H:10 Conf:96%
+Total Process Time - 20.5637 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:71 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:66 W:18 H:10 Conf:96%
+Total Process Time - 22.3584 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:72 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 17.9487 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:73 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:65 W:18 H:9 Conf:96%
+Total Process Time - 18.8935 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:74 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:66 W:18 H:10 Conf:96%
+Total Process Time - 17.017 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:75 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:66 W:18 H:10 Conf:96%
+Total Process Time - 19.1339 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:31706 F:76 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:66 W:18 H:10 Conf:96%
+Total Process Time - 18.4968 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:31512 F:77 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:66 W:18 H:10 Conf:96%
+Total Process Time - 18.8736 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:31563 F:78 PC:1 PN:1
+
+IR C_Dog1 : Ny:-64 Nz:66 W:18 H:10 Conf:81%
+Total Process Time - 17.5698 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:8033 F:79 PC:1 PN:1
+
+IR C_Dog1 : Ny:-56 Nz:58 W:5 H:4 Conf:96%
+Total Process Time - 17.9151 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:7311 F:80 PC:1 PN:1
+
+IR C_Dog1 : Ny:-54 Nz:54 W:9 H:5 Conf:96%
+Total Process Time - 17.7879 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:25046 F:81 PC:1 PN:1
+
+IR C_Dog1 : Ny:-49 Nz:52 W:8 H:6 Conf:97%
+Total Process Time - 17.7019 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:20679 F:82 PC:1 PN:1
+
+IR C_Dog1 : Ny:-47 Nz:49 W:6 H:5 Conf:97%
+Total Process Time - 20.9142 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:19537 F:83 PC:1 PN:1
+
+IR C_Dog1 : Ny:-47 Nz:49 W:6 H:5 Conf:97%
+Total Process Time - 16.6927 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:19332 F:84 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:45 W:5 H:3 Conf:97%
+Total Process Time - 18.4972 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:85 PC:1 PN:1
+
+IR C_Dog1 : Ny:-43 Nz:46 W:4 H:4 Conf:97%
+Total Process Time - 17.6718 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:86 PC:1 PN:1
+
+IR C_Dog1 : Ny:-43 Nz:46 W:5 H:4 Conf:97%
+Total Process Time - 15.5608 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:87 PC:1 PN:1
+
+IR C_Dog1 : Ny:-43 Nz:46 W:4 H:4 Conf:97%
+Total Process Time - 12.1458 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:88 PC:1 PN:1
+
+IR C_Dog1 : Ny:-43 Nz:46 W:4 H:4 Conf:97%
+Total Process Time - 12.3149 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:89 PC:1 PN:1
+
+IR C_Dog1 : Ny:-43 Nz:46 W:4 H:4 Conf:97%
+Total Process Time - 11.695 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:90 PC:1 PN:1
+
+IR C_Dog1 : Ny:-43 Nz:46 W:4 H:4 Conf:97%
+Total Process Time - 11.557 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:91 PC:1 PN:1
+
+IR C_Dog1 : Ny:-43 Nz:46 W:4 H:4 Conf:97%
+Total Process Time - 12.071 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:92 PC:1 PN:1
+
+IR C_Dog1 : Ny:-43 Nz:46 W:8 H:7 Conf:65%
+Total Process Time - 10.0122 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:93 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:46 W:11 H:7 Conf:65%
+Total Process Time - 10.4606 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:94 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:46 W:11 H:6 Conf:65%
+Total Process Time - 12.1656 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:95 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:46 W:11 H:6 Conf:65%
+Total Process Time - 9.67449 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:96 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:10 H:6 Conf:65%
+Total Process Time - 12.7006 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:97 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:10 H:6 Conf:65%
+Total Process Time - 12.7578 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:98 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:46 W:11 H:6 Conf:65%
+Total Process Time - 10.3824 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:99 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:46 W:11 H:6 Conf:65%
+Total Process Time - 13.4849 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:100 PC:1 PN:1
+
+IR C_Dog1 : Ny:-43 Nz:47 W:4 H:4 Conf:97%
+Total Process Time - 9.17869 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:101 PC:1 PN:1
+
+IR C_Dog1 : Ny:-43 Nz:47 W:4 H:4 Conf:97%
+Total Process Time - 12.6594 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:102 PC:1 PN:1
+
+IR C_Dog1 : Ny:-43 Nz:47 W:4 H:4 Conf:97%
+Total Process Time - 10.2531 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:103 PC:1 PN:1
+
+IR C_Dog1 : Ny:-43 Nz:47 W:4 H:4 Conf:97%
+Total Process Time - 11.8931 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:104 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:8 H:6 Conf:65%
+Total Process Time - 12.5717 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:105 PC:1 PN:1
+
+IR C_Dog1 : Ny:-43 Nz:47 W:10 H:6 Conf:65%
+Total Process Time - 9.3741 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:106 PC:1 PN:1
+
+IR C_Dog1 : Ny:-43 Nz:47 W:10 H:6 Conf:65%
+Total Process Time - 13.4986 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:107 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:9 H:6 Conf:65%
+Total Process Time - 9.54389 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:108 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:9 H:6 Conf:65%
+Total Process Time - 11.1964 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:109 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:9 H:6 Conf:65%
+Total Process Time - 12.3346 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:110 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:10 H:6 Conf:65%
+Total Process Time - 9.39067 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:111 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:9 H:6 Conf:65%
+Total Process Time - 12.3989 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:112 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:11 H:6 Conf:65%
+Total Process Time - 9.8385 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:113 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:11 H:6 Conf:65%
+Total Process Time - 11.897 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:114 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:11 H:6 Conf:65%
+Total Process Time - 11.91 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:115 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:11 H:6 Conf:65%
+Total Process Time - 9.43801 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:116 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:11 H:6 Conf:65%
+Total Process Time - 13.9313 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:117 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:11 H:6 Conf:65%
+Total Process Time - 11.6628 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:118 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:11 H:6 Conf:65%
+Total Process Time - 14.5314 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:119 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:12 H:6 Conf:65%
+Total Process Time - 13.2481 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:120 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:11 H:6 Conf:65%
+Total Process Time - 9.17476 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:121 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:11 H:6 Conf:65%
+Total Process Time - 12.4446 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:122 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:11 H:6 Conf:65%
+Total Process Time - 9.61651 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:123 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:11 H:6 Conf:65%
+Total Process Time - 11.0087 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:124 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:11 H:6 Conf:65%
+Total Process Time - 11.4689 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:125 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:11 H:6 Conf:65%
+Total Process Time - 9.3805 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:126 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:11 H:6 Conf:65%
+Total Process Time - 14.0891 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:127 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:12 H:6 Conf:65%
+Total Process Time - 11.6154 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:128 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:12 H:6 Conf:65%
+Total Process Time - 11.2085 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:129 PC:1 PN:1
+
+IR C_Dog1 : Ny:-44 Nz:47 W:12 H:6 Conf:65%
+Total Process Time - 13.5325 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:130 PC:1 PN:1
+
+IR C_Dog1 : Ny:-45 Nz:48 W:4 H:4 Conf:97%
+Total Process Time - 9.48617 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:131 PC:1 PN:1
+
+IR C_Dog1 : Ny:-45 Nz:48 W:4 H:4 Conf:97%
+Total Process Time - 12.7964 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:132 PC:1 PN:1
+
+IR C_Dog1 : Ny:-56 Nz:58 W:11 H:7 Conf:96%
+Total Process Time - 10.0835 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:133 PC:1 PN:1
+
+IR C_Dog1 : Ny:-56 Nz:58 W:11 H:7 Conf:96%
+Total Process Time - 10.2381 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:134 PC:1 PN:1
+
+IR C_Dog1 : Ny:-58 Nz:62 W:14 H:8 Conf:96%
+Total Process Time - 11.9223 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:135 PC:1 PN:1
+
+IR C_Dog1 : Ny:-58 Nz:62 W:14 H:8 Conf:96%
+Total Process Time - 9.29384 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:136 PC:1 PN:1
+
+IR C_Dog1 : Ny:-62 Nz:65 W:18 H:8 Conf:96%
+Total Process Time - 12.5831 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:137 PC:1 PN:1
+
+IR C_Dog1 : Ny:-62 Nz:65 W:18 H:8 Conf:96%
+Total Process Time - 9.51519 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:138 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:10 Conf:96%
+Total Process Time - 10.6896 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:139 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:10 Conf:96%
+Total Process Time - 11.7455 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:140 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:9 Conf:96%
+Total Process Time - 10.248 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:141 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:9 Conf:96%
+Total Process Time - 14.2556 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:142 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:10 Conf:96%
+Total Process Time - 9.87157 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:143 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:10 Conf:96%
+Total Process Time - 10.9863 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:144 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:10 Conf:96%
+Total Process Time - 11.623 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:145 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:9 Conf:96%
+Total Process Time - 12.2904 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:146 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:10 Conf:96%
+Total Process Time - 11.6144 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:147 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:9 Conf:96%
+Total Process Time - 9.48196 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:148 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:9 Conf:96%
+Total Process Time - 11.0157 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:149 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:9 Conf:96%
+Total Process Time - 11.0049 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:150 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:10 Conf:96%
+Total Process Time - 9.99324 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:151 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:10 Conf:96%
+Total Process Time - 12.1098 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:152 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:10 Conf:96%
+Total Process Time - 9.88144 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:22088 F:153 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:10 Conf:96%
+Total Process Time - 14.2285 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:22062 F:154 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:9 Conf:96%
+Total Process Time - 12.4011 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:21692 F:155 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:9 Conf:96%
+Total Process Time - 9.63294 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:21423 F:156 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:9 Conf:96%
+Total Process Time - 13.4285 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:21370 F:157 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:68 W:19 H:9 Conf:96%
+Total Process Time - 10.1569 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:22310 F:158 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:68 W:19 H:9 Conf:96%
+Total Process Time - 10.772 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:21511 F:159 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:68 W:19 H:9 Conf:96%
+Total Process Time - 10.9045 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:21159 F:160 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:9 Conf:96%
+Total Process Time - 12.3399 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:20756 F:161 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:9 Conf:96%
+Total Process Time - 13.7967 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:20128 F:162 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:9 Conf:96%
+Total Process Time - 11.2097 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:20074 F:163 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:68 W:19 H:9 Conf:96%
+Total Process Time - 10.9018 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:19995 F:164 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:68 W:19 H:9 Conf:96%
+Total Process Time - 12.9706 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:20242 F:165 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:68 W:19 H:9 Conf:96%
+Total Process Time - 9.31348 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:19573 F:166 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:9 Conf:96%
+Total Process Time - 13.7987 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:167 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:9 Conf:96%
+Total Process Time - 12.3325 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:168 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:68 W:18 H:9 Conf:96%
+Total Process Time - 11.2818 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:169 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:19 H:10 Conf:96%
+Total Process Time - 10.3209 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:170 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:68 W:19 H:9 Conf:96%
+Total Process Time - 11.2527 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:171 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:19 H:10 Conf:96%
+Total Process Time - 13.5596 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:172 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:19 H:10 Conf:96%
+Total Process Time - 10.4758 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:173 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:19 H:10 Conf:96%
+Total Process Time - 12.45 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:174 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:19 H:10 Conf:96%
+Total Process Time - 11.2502 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:175 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:19 H:10 Conf:96%
+Total Process Time - 12.1963 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:176 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:18 H:8 Conf:96%
+Total Process Time - 13.5583 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:177 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:68 W:19 H:9 Conf:96%
+Total Process Time - 9.20281 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:178 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:18 H:10 Conf:96%
+Total Process Time - 11.4157 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:179 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:18 H:9 Conf:95%
+Total Process Time - 11.1929 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:180 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:18 H:9 Conf:95%
+Total Process Time - 9.61522 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:181 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:18 H:9 Conf:95%
+Total Process Time - 13.3311 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:182 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:18 H:9 Conf:95%
+Total Process Time - 24.1075 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:183 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:19 H:9 Conf:96%
+Total Process Time - 15.9101 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:184 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:19 H:9 Conf:96%
+Total Process Time - 20.4268 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:185 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:19 H:9 Conf:96%
+Total Process Time - 13.546 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:186 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:19 H:9 Conf:96%
+Total Process Time - 16.0867 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:187 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:19 H:9 Conf:96%
+Total Process Time - 9.93226 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:188 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:19 H:9 Conf:96%
+Total Process Time - 13.9991 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:189 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:19 H:9 Conf:96%
+Total Process Time - 9.70276 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:190 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:69 W:18 H:9 Conf:96%
+Total Process Time - 14.6489 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:191 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:69 W:18 H:9 Conf:96%
+Total Process Time - 23.4436 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:192 PC:1 PN:1
+
+IR C_Dog1 : Ny:-65 Nz:69 W:18 H:9 Conf:96%
+Total Process Time - 23.4609 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:193 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:19 H:9 Conf:96%
+Total Process Time - 24.4461 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:194 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:19 H:9 Conf:96%
+Total Process Time - 24.8388 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:195 PC:1 PN:1
+
+IR C_Dog1 : Ny:-66 Nz:69 W:19 H:9 Conf:96%
+Total Process Time - 24.0203 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:196 PC:1 PN:1
+
+IR C_Dog1 : Ny:-24 Nz:-180 W:12 H:6 Conf:91%
+Total Process Time - 25.0905 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:197 PC:1 PN:1
+
+IR C_Dog1 : Ny:-75 Nz:79 W:21 H:11 Conf:95%
+Total Process Time - 28.0241 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:198 PC:1 PN:1
+
+IR C_Dog1 : Ny:-77 Nz:81 W:22 H:11 Conf:95%
+Total Process Time - 27.1363 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:199 PC:1 PN:1
+
+IR C_Dog1 : Ny:-80 Nz:86 W:24 H:12 Conf:94%
+Total Process Time - 20.6866 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:200 PC:1 PN:1
+
+IR C_Dog1 : Ny:-84 Nz:89 W:26 H:13 Conf:94%
+Total Process Time - 14.0327 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:201 PC:1 PN:1
+
+IR C_Dog1 : Ny:-97 Nz:105 W:30 H:15 Conf:93%
+Total Process Time - 12.6292 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:202 PC:1 PN:1
+
+IR C_Dog1 : Ny:-97 Nz:105 W:30 H:15 Conf:93%
+Total Process Time - 17.4542 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:203 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:32 H:15 Conf:93%
+Total Process Time - 13.7778 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:204 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:32 H:15 Conf:93%
+Total Process Time - 15.3433 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:205 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:32 H:15 Conf:93%
+Total Process Time - 16.6302 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:206 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:32 H:15 Conf:93%
+Total Process Time - 14.7082 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:207 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:32 H:15 Conf:93%
+Total Process Time - 18.7996 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:208 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:32 H:15 Conf:93%
+Total Process Time - 14.2142 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:209 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:32 H:17 Conf:93%
+Total Process Time - 17.4202 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:210 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 15.8846 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:211 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 15.1883 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:212 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:17 Conf:93%
+Total Process Time - 17.4637 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:213 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 12.8885 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:214 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 10.956 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:215 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:17 Conf:93%
+Total Process Time - 15.2154 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:216 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:17 Conf:93%
+Total Process Time - 11.9704 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:217 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:30 H:16 Conf:93%
+Total Process Time - 13.5288 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:218 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:30 H:16 Conf:93%
+Total Process Time - 12.962 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:219 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:30 H:16 Conf:93%
+Total Process Time - 11.5052 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:220 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:30 H:16 Conf:93%
+Total Process Time - 16.0882 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:221 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 10.9474 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:222 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 14.5822 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:223 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 13.1787 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:224 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:32 H:16 Conf:93%
+Total Process Time - 11.6953 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:225 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 16.5235 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:226 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:30 H:16 Conf:93%
+Total Process Time - 12.5952 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:227 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 14.7266 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:228 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 12.4724 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:229 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 10.7833 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:29358 F:230 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 15.1634 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:29322 F:231 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 11.1896 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:29127 F:232 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 15.0125 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:29264 F:233 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 13.0367 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:31545 F:234 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 10.2188 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:31586 F:235 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 15.295 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:31377 F:236 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 12.1248 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:33777 F:237 PC:1 PN:1
+
+IR C_Dog1 : Ny:-99 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 11.2367 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:32993 F:238 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:30 H:16 Conf:93%
+Total Process Time - 13.0467 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:32075 F:239 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:30 H:16 Conf:93%
+Total Process Time - 11.1165 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:31394 F:240 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:30 H:16 Conf:93%
+Total Process Time - 15.1272 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:31238 F:241 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:30 H:16 Conf:93%
+Total Process Time - 12.5292 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:31235 F:242 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:32 H:16 Conf:93%
+Total Process Time - 14.7898 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:31157 F:243 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 12.8061 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:31047 F:244 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 10.8782 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:30701 F:245 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 15.837 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:30445 F:246 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 11.4481 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:30259 F:247 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 13.6445 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:30349 F:248 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 13.921 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:31660 F:249 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:16 Conf:93%
+Total Process Time - 10.7682 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:31571 F:250 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:15 Conf:93%
+Total Process Time - 15.7169 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:31148 F:251 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:15 Conf:93%
+Total Process Time - 17.3876 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:31160 F:252 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:15 Conf:93%
+Total Process Time - 13.0167 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:31249 F:253 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:15 Conf:93%
+Total Process Time - 12.7101 ms
+Sent Target Data to C4I : L:23
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:254 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:15 Conf:93%
+Total Process Time - 10.6329 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:255 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:15 Conf:93%
+Total Process Time - 14.6501 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:256 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:15 Conf:93%
+Total Process Time - 11.2534 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:257 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:15 Conf:93%
+Total Process Time - 14.7504 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:258 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:15 Conf:93%
+Total Process Time - 12.6213 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:259 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:15 Conf:93%
+Total Process Time - 14.9785 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:260 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:107 W:31 H:15 Conf:93%
+Total Process Time - 14.0937 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:261 PC:1 PN:1
+
+IR C_Dog1 : Ny:-97 Nz:107 W:32 H:15 Conf:93%
+Total Process Time - 11.3138 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:262 PC:1 PN:1
+
+IR C_Dog1 : Ny:-97 Nz:107 W:32 H:15 Conf:93%
+Total Process Time - 16.3081 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:263 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:108 W:31 H:16 Conf:93%
+Total Process Time - 12.0003 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:264 PC:1 PN:1
+
+IR C_Dog1 : Ny:-97 Nz:108 W:31 H:16 Conf:93%
+Total Process Time - 11.7161 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:265 PC:1 PN:1
+
+IR C_Dog1 : Ny:-97 Nz:108 W:31 H:16 Conf:93%
+Total Process Time - 15.4774 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:266 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:113 W:31 H:15 Conf:93%
+Total Process Time - 11.3713 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:267 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:113 W:31 H:15 Conf:93%
+Total Process Time - 14.9144 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:268 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:113 W:31 H:16 Conf:93%
+Total Process Time - 14.4248 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:269 PC:1 PN:1
+
+IR C_Dog1 : Ny:-98 Nz:113 W:31 H:16 Conf:93%
+Total Process Time - 15.2903 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:270 PC:1 PN:1
+
+IR C_Dog1 : Ny:-97 Nz:111 W:31 H:16 Conf:93%
+Total Process Time - 14.5919 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:271 PC:1 PN:1
+
+IR C_Dog1 : Ny:-96 Nz:111 W:30 H:16 Conf:93%
+Total Process Time - 12.527 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:272 PC:1 PN:1
+
+IR C_Dog1 : Ny:-97 Nz:113 W:31 H:16 Conf:93%
+Total Process Time - 16.5066 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:273 PC:1 PN:1
+
+IR C_Dog1 : Ny:-97 Nz:113 W:30 H:17 Conf:93%
+Total Process Time - 12.719 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:274 PC:1 PN:1
+
+IR C_Dog1 : Ny:-97 Nz:113 W:30 H:17 Conf:93%
+Total Process Time - 11.2946 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:275 PC:1 PN:1
+
+IR C_Dog1 : Ny:-97 Nz:112 W:31 H:16 Conf:93%
+Total Process Time - 14.5709 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:276 PC:1 PN:1
+
+IR C_Dog1 : Ny:-97 Nz:112 W:31 H:16 Conf:93%
+Total Process Time - 11.2261 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:277 PC:1 PN:1
+
+IR C_Dog1 : Ny:-97 Nz:113 W:31 H:16 Conf:93%
+Total Process Time - 15.0295 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:278 PC:1 PN:1
+
+IR C_Dog1 : Ny:-96 Nz:113 W:30 H:15 Conf:93%
+Total Process Time - 12.4398 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:279 PC:1 PN:1
+
+IR C_Dog1 : Ny:-96 Nz:113 W:32 H:16 Conf:93%
+Total Process Time - 10.8315 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:280 PC:1 PN:1
+
+IR C_Dog1 : Ny:-97 Nz:113 W:31 H:16 Conf:93%
+Total Process Time - 15.0062 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:281 PC:1 PN:1
+
+IR C_Dog1 : Ny:-97 Nz:113 W:31 H:15 Conf:93%
+Total Process Time - 12.0898 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:282 PC:1 PN:1
+
+IR C_Dog1 : Ny:-96 Nz:113 W:30 H:15 Conf:93%
+Total Process Time - 16.6648 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:283 PC:1 PN:1
+
+IR C_Dog1 : Ny:-96 Nz:113 W:30 H:16 Conf:93%
+Total Process Time - 15.3531 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:284 PC:1 PN:1
+
+IR C_Dog1 : Ny:-97 Nz:113 W:31 H:16 Conf:93%
+Total Process Time - 14.384 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:285 PC:1 PN:1
+
+IR C_Dog1 : Ny:-97 Nz:117 W:31 H:16 Conf:93%
+Total Process Time - 14.3002 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:286 PC:1 PN:1
+
+IR C_Dog1 : Ny:-96 Nz:120 W:30 H:16 Conf:93%
+Total Process Time - 10.9243 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Sent Video Data to C4I : L:-1 F:287 PC:1 PN:1
+
+IR C_Dog1 : Ny:-96 Nz:120 W:30 H:16 Conf:93%
+Total Process Time - 17.3007 ms
+Sent Target Data to C4I : L:-1
+[C4I FRAME DEBUG] VideoType=3 Channels=3 Type=16 Size=640x512
+Process Closed Successfully...
+Terminated Successfully...

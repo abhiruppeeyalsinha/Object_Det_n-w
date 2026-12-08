@@ -1,0 +1,23 @@
+
+
+
+{
+    "AI_Port"               : 5664,
+    "C4I_Port"              : 6554,
+    "C4I_IPAddr"            : "172.17.212.8",
+
+    "Data_SavePath"         : "",
+
+    "IR_VideoSrc"           : "/home/abhirup/Desktop/Development/NEW_1/IR_dual_drone_vid.mp4",
+    "EO_VideoSrc"           : "/home/abhirup/Videos/Clusturing_With_Classical/EO_15-24-23.984.avi",
+
+    "IR_Detect_Model"       : "/home/abhirup/Desktop/Development/xavier_4ThOCt/EotsAI-V1.1.4_GetacNew/EotsAI-V1.1.4/Models/GETAC_IR_Detect.engine",
+    "EO_Detect_Model"       : "/home/abhirup/Desktop/Development/xavier_4ThOCt/EotsAI-V1.1.4_GetacNew/EotsAI-V1.1.4/Models/GETAC_EO_Detect.engine",
+
+    "IR_Track_Model"        : "/home/abhirup/Desktop/Development/xavier_4ThOCt/EotsAI-V1.1.4_GetacNew/EotsAI-V1.1.4/Models/GETAC_IR_Track.engine",
+    "EO_Track_Model"        : "/home/abhirup/Desktop/Development/xavier_4ThOCt/EotsAI-V1.1.4_GetacNew/EotsAI-V1.1.4/Models/GETAC_EO_Track.engine"
+}
+
+
+
+
