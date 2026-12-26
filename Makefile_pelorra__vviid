@@ -1,0 +1,87 @@
+.RECIPEPREFIX := >
+
+CXX := g++
+
+TARGET := Pleora_stream
+SRC := Pleora_stream.cpp
+OBJ := $(SRC:.cpp=.o)
+
+# ==============================================
+# Pleora eBUS SDK paths
+# ==============================================
+
+EBUS_ROOT := /opt/pleora/ebus_sdk/Ubuntu-22.04-x86_64
+EBUS_INC := $(EBUS_ROOT)/include
+EBUS_LIB := $(EBUS_ROOT)/lib
+
+# ==============================================
+# Compiler flags
+# ==============================================
+
+CPPFLAGS := -I$(EBUS_INC) $(shell pkg-config --cflags opencv4)
+CXXFLAGS := -std=c++17 -O2 -Wall -Wextra -pthread
+
+# ==============================================
+# Linker flags
+# ==============================================
+
+LDFLAGS := -L$(EBUS_LIB) -Wl,-rpath,$(EBUS_LIB)
+
+# ==============================================
+# Detect Pleora SDK libraries
+# ==============================================
+
+PV_SYSTEM_LIB := $(firstword $(wildcard \
+    $(EBUS_LIB)/libPvSystem.so \
+    $(EBUS_LIB)/libPvSystem.so.6.5))
+
+PV_BUFFER_LIB := $(firstword $(wildcard \
+    $(EBUS_LIB)/libPvBuffer.so \
+    $(EBUS_LIB)/libPvBuffer.so.6.5))
+
+# ==============================================
+# Pleora SDK libraries
+# ==============================================
+
+PLEORA_LIBS := \
+    -Wl,--no-as-needed \
+    -Wl,--start-group \
+    $(PV_SYSTEM_LIB) \
+    $(PV_BUFFER_LIB) \
+    -lPvStream \
+    -lPvDevice \
+    -lPvBase \
+    -lPvGenICam \
+    -Wl,--end-group \
+    -Wl,--as-needed
+
+LDLIBS := $(PLEORA_LIBS) $(shell pkg-config --libs opencv4) -pthread
+
+# ==============================================
+# Build targets
+# ==============================================
+
+.PHONY: all clean run check check-sdk
+
+all: check-sdk $(TARGET)
+
+check-sdk:
+>test -d "$(EBUS_INC)" || { echo "ERROR: Pleora include directory not found"; exit 1; }
+>test -d "$(EBUS_LIB)" || { echo "ERROR: Pleora library directory not found"; exit 1; }
+>test -n "$(PV_SYSTEM_LIB)" || { echo "ERROR: libPvSystem not found"; exit 1; }
+>pkg-config --exists opencv4 || { echo "ERROR: OpenCV4 not detected"; exit 1; }
+
+$(TARGET): $(OBJ) | check-sdk
+>$(CXX) $(OBJ) -o $@ $(LDFLAGS) $(LDLIBS)
+
+%.o: %.cpp | check-sdk
+>$(CXX) $(CPPFLAGS) $(CXXFLAGS) -c $< -o $@
+
+run: $(TARGET)
+>./$(TARGET)
+
+check: $(TARGET)
+>ldd ./$(TARGET)
+
+clean:
+>rm -f $(OBJ) $(TARGET)
