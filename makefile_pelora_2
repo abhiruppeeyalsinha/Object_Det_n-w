@@ -1,0 +1,416 @@
+# ============================================================
+# EotsAI Makefile
+# CUDA 11.8 + TensorRT 8.5.3.1 + OpenCV GPU + cuDNN
+# Mandatory TensorRT and Pleora eBUS
+# ============================================================
+
+.DEFAULT_GOAL := all
+
+CXX := g++
+
+TARGET := Exe-EotsAI
+
+SRC_DIR := Src
+INC_DIR := Inc
+OBJ_DIR := Obj
+
+# ============================================================
+# Module paths
+# ============================================================
+
+CUDA_HOME := /usr/local/cuda-11.8
+TENSORRT_HOME := /usr/local/TensorRT-8.5.3.1
+OPENCV_HOME := /usr/local/opencv4_GPU
+CUDNN_HOME := /usr/local/cudnn
+
+NVCC := $(CUDA_HOME)/bin/nvcc
+
+TENSORRT_INCLUDE := $(TENSORRT_HOME)/include
+TENSORRT_LIB := $(TENSORRT_HOME)/lib
+
+# ============================================================
+# Architecture
+# ============================================================
+
+ARCH := $(shell uname -m)
+
+ifeq ($(ARCH),aarch64)
+CUDA_ARCH_FLAGS := -arch=sm_87
+GLIB_INCLUDE := /usr/lib/aarch64-linux-gnu/glib-2.0/include
+else ifeq ($(ARCH),x86_64)
+CUDA_ARCH_FLAGS := -arch=sm_86
+GLIB_INCLUDE := /usr/lib/x86_64-linux-gnu/glib-2.0/include
+else
+$(error Unsupported architecture: $(ARCH))
+endif
+
+# ============================================================
+# Source files
+# ============================================================
+
+SRCS := $(filter-out $(SRC_DIR)/IRCaptureBackend.cpp,\
+         $(wildcard $(SRC_DIR)/*.cpp))
+
+CPP_OBJS := $(patsubst $(SRC_DIR)/%.cpp,\
+            $(OBJ_DIR)/%.o,$(SRCS))
+
+ENGINE_KERNEL_OBJS := $(OBJ_DIR)/EngineKernels.o
+
+OBJS := $(CPP_OBJS) $(ENGINE_KERNEL_OBJS)
+
+DEPS := $(OBJS:.o=.d)
+
+# ============================================================
+# Compiler flags
+# ============================================================
+
+BASE_CXXFLAGS := -std=c++17 -Wall -g3 -MMD -MP \
+                 -fpermissive \
+                 -Wno-deprecated-declarations \
+                 -Wno-unused-result \
+                 -Wno-maybe-uninitialized
+
+BASE_CXXFLAGS += -I./$(INC_DIR)
+
+# CUDA
+BASE_CXXFLAGS += -I$(CUDA_HOME)/include
+
+# TensorRT
+BASE_CXXFLAGS += -I$(TENSORRT_INCLUDE)
+
+# OpenCV GPU
+BASE_CXXFLAGS += -I$(OPENCV_HOME)/include/opencv4
+
+# cuDNN
+BASE_CXXFLAGS += -I$(CUDNN_HOME)/include
+
+# GStreamer
+BASE_CXXFLAGS += -I/usr/include/gstreamer-1.0
+BASE_CXXFLAGS += -I/usr/include/gstreamer-1.0/gst
+BASE_CXXFLAGS += -I/usr/include/gstreamer-1.0/gst/app
+BASE_CXXFLAGS += -I/usr/include/gstreamer-1.0/gst/rtsp
+BASE_CXXFLAGS += -I/usr/include/gstreamer-1.0/gst/rtsp-server
+
+# GLib
+BASE_CXXFLAGS += -I/usr/include/glib-2.0
+BASE_CXXFLAGS += -I$(GLIB_INCLUDE)
+
+# Architecture-specific headers
+BASE_CXXFLAGS += -I/usr/include/$(ARCH)-linux-gnu
+
+# TensorRT always enabled
+BASE_CXXFLAGS += -DEOTS_HAVE_TENSORRT=1
+
+# ============================================================
+# pkg-config
+# ============================================================
+
+FFMPEG_PKGS := libavdevice libavformat libavcodec \
+               libswscale libavutil libswresample
+
+PKG_CONFIG_PKGS := gstreamer-1.0 \
+                   gstreamer-app-1.0 \
+                   gstreamer-rtsp-server-1.0 \
+                   glib-2.0 \
+                   libcurl \
+                   $(FFMPEG_PKGS)
+
+PKG_CFLAGS := $(shell pkg-config --cflags $(PKG_CONFIG_PKGS) 2>/dev/null)
+PKG_LIBS := $(shell pkg-config --libs $(PKG_CONFIG_PKGS) 2>/dev/null)
+
+CXXFLAGS := $(BASE_CXXFLAGS) $(PKG_CFLAGS)
+
+# ============================================================
+# OpenCV GPU libraries
+# ============================================================
+
+OPENCV_LIBS := \
+    -lopencv_stitching \
+    -lopencv_aruco \
+    -lopencv_bgsegm \
+    -lopencv_bioinspired \
+    -lopencv_ccalib \
+    -lopencv_dnn_objdetect \
+    -lopencv_dnn_superres \
+    -lopencv_dpm \
+    -lopencv_highgui \
+    -lopencv_face \
+    -lopencv_freetype \
+    -lopencv_fuzzy \
+    -lopencv_hfs \
+    -lopencv_img_hash \
+    -lopencv_line_descriptor \
+    -lopencv_quality \
+    -lopencv_reg \
+    -lopencv_rgbd \
+    -lopencv_saliency \
+    -lopencv_shape \
+    -lopencv_stereo \
+    -lopencv_structured_light \
+    -lopencv_phase_unwrapping \
+    -lopencv_superres \
+    -lopencv_optflow \
+    -lopencv_surface_matching \
+    -lopencv_tracking \
+    -lopencv_datasets \
+    -lopencv_text \
+    -lopencv_dnn \
+    -lopencv_plot \
+    -lopencv_ml \
+    -lopencv_videostab \
+    -lopencv_videoio \
+    -lopencv_ximgproc \
+    -lopencv_video \
+    -lopencv_xobjdetect \
+    -lopencv_objdetect \
+    -lopencv_calib3d \
+    -lopencv_imgcodecs \
+    -lopencv_features2d \
+    -lopencv_flann \
+    -lopencv_xphoto \
+    -lopencv_photo \
+    -lopencv_imgproc \
+    -lopencv_core \
+    -lopencv_cudaimgproc \
+    -lopencv_cudaarithm \
+    -lopencv_cudawarping \
+    -lopencv_cudafilters \
+    -lopencv_cudafeatures2d \
+    -lopencv_cudabgsegm \
+    -lopencv_cudacodec
+
+# ============================================================
+# Linker flags
+# ============================================================
+
+LDFLAGS := \
+    -L$(CUDA_HOME)/lib64 \
+    -L$(TENSORRT_LIB) \
+    -L$(OPENCV_HOME)/lib \
+    -L$(CUDNN_HOME)/lib
+
+LDFLAGS += \
+    -Wl,-rpath,$(CUDA_HOME)/lib64 \
+    -Wl,-rpath,$(TENSORRT_LIB) \
+    -Wl,-rpath,$(OPENCV_HOME)/lib \
+    -Wl,-rpath,$(CUDNN_HOME)/lib
+
+LDFLAGS += $(OPENCV_LIBS)
+LDFLAGS += $(PKG_LIBS)
+
+# FFmpeg
+LDFLAGS += \
+    -lavformat \
+    -lavcodec \
+    -lswscale \
+    -lavutil \
+    -lswresample \
+    -lavdevice
+
+# GStreamer and curl
+LDFLAGS += \
+    -lcurl \
+    -lgstrtspserver-1.0 \
+    -lgstreamer-1.0 \
+    -lgobject-2.0 \
+    -lglib-2.0 \
+    -lgstapp-1.0 \
+    -lgstbase-1.0
+
+# TensorRT + CUDA + cuDNN
+LDFLAGS += \
+    -lnvinfer \
+    -lnvonnxparser \
+    -lnvinfer_plugin \
+    -lcudart \
+    -lcudnn \
+    -lcuda
+
+LDFLAGS += -pthread -lrt -ldl -fopenmp
+
+# ============================================================
+# NVCC flags
+# ============================================================
+
+NVCC_FLAGS := \
+    -std=c++17 \
+    -O2 \
+    -lineinfo \
+    -MMD \
+    -MP \
+    -Xcompiler -fPIC \
+    $(CUDA_ARCH_FLAGS) \
+    -I$(INC_DIR) \
+    -I$(CUDA_HOME)/include \
+    -I$(TENSORRT_INCLUDE) \
+    -I$(OPENCV_HOME)/include/opencv4 \
+    -I$(CUDNN_HOME)/include \
+    -Xcudafe --diag_suppress=611
+
+# ============================================================
+# Pleora eBUS SDK - Mandatory
+# ============================================================
+
+EBUS_HOME := /opt/pleora/ebus_sdk/Ubuntu-22.04-$(ARCH)
+
+EBUS_INC := $(EBUS_HOME)/include
+EBUS_LIB := $(EBUS_HOME)/lib
+
+# Detect unversioned or versioned Pleora libraries
+PV_SYSTEM_LIB := $(firstword $(wildcard \
+    $(EBUS_LIB)/libPvSystem.so \
+    $(EBUS_LIB)/libPvSystem.so.6.5))
+
+PV_BUFFER_LIB := $(firstword $(wildcard \
+    $(EBUS_LIB)/libPvBuffer.so \
+    $(EBUS_LIB)/libPvBuffer.so.6.5))
+
+# Always enable Pleora
+CXXFLAGS += \
+    -DEOTS_HAVE_EBUS=1 \
+    -DEOTS_EBUS_HOME=\"$(EBUS_HOME)\" \
+    -I$(EBUS_INC)
+
+# Pleora libraries
+EBUS_LIBS := \
+    -L$(EBUS_LIB) \
+    -Wl,-rpath,$(EBUS_LIB) \
+    -Wl,--no-as-needed \
+    -Wl,--start-group \
+    $(PV_SYSTEM_LIB) \
+    $(PV_BUFFER_LIB) \
+    -lPvStream \
+    -lPvDevice \
+    -lPvBase \
+    -lPvGenICam \
+    -Wl,--end-group \
+    -Wl,--as-needed
+
+# IR capture module
+IR_MODULE := libEotsIRCapture.so
+
+IR_TEST_MODULE := $(IR_MODULE)
+
+IR_CAPTURE_TEST := $(OBJ_DIR)/ir-fixture/ir-capture-tests
+
+IR_TEST_LIBS := \
+    -L. \
+    -Wl,-rpath,'$$ORIGIN/..' \
+    -lEotsIRCapture \
+    $(EBUS_LIBS)
+
+IR_TEST_ENV := \
+    GENICAM_ROOT_V3_4=$${GENICAM_ROOT_V3_4:-$(EBUS_HOME)/lib/genicam} \
+    GENICAM_ROOT=$${GENICAM_ROOT:-$(EBUS_HOME)/lib/genicam}
+
+# ============================================================
+# Pleora SDK validation
+# ============================================================
+
+.PHONY: all clean test check-ebus
+
+check-ebus:
+	@test -d "$(EBUS_INC)" || { echo "ERROR: Pleora include directory missing"; exit 1; }
+	@test -d "$(EBUS_LIB)" || { echo "ERROR: Pleora library directory missing"; exit 1; }
+	@test -f "$(EBUS_INC)/PvSystem.h" || { echo "ERROR: PvSystem.h missing"; exit 1; }
+	@test -n "$(PV_SYSTEM_LIB)" || { echo "ERROR: libPvSystem missing"; exit 1; }
+	@test -n "$(PV_BUFFER_LIB)" || { echo "ERROR: libPvBuffer missing"; exit 1; }
+	@echo "Pleora eBUS SDK verified"
+
+# ============================================================
+# Default target
+# ============================================================
+
+all: check-ebus $(TARGET)
+
+# ============================================================
+# Main executable
+# ============================================================
+
+$(TARGET): $(OBJS) $(IR_MODULE) | check-ebus
+	$(CXX) $(OBJS) -o $@ $(LDFLAGS)
+
+# ============================================================
+# Compile C++ sources
+# ============================================================
+
+$(OBJ_DIR)/%.o: $(SRC_DIR)/%.cpp | $(OBJ_DIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# ============================================================
+# Compile CUDA kernels
+# ============================================================
+
+$(OBJ_DIR)/EngineKernels.o: $(SRC_DIR)/EngineKernels.cu Inc/EngineKernels.h | $(OBJ_DIR)
+	$(NVCC) $(NVCC_FLAGS) -c $< -o $@
+
+# ============================================================
+# Object directory
+# ============================================================
+
+$(OBJ_DIR):
+	mkdir -p -m 775 $(OBJ_DIR)
+
+# ============================================================
+# Test executables
+# ============================================================
+
+test: $(OBJ_DIR)/tracking-tests \
+      $(OBJ_DIR)/recording-tests \
+      $(OBJ_DIR)/engine-tests \
+      $(OBJ_DIR)/ir-reader-tests \
+      $(OBJ_DIR)/eo-capture-tests \
+      $(IR_CAPTURE_TEST)
+	$(OBJ_DIR)/tracking-tests
+	$(OBJ_DIR)/recording-tests
+	$(OBJ_DIR)/engine-tests
+	$(IR_TEST_ENV) $(OBJ_DIR)/ir-reader-tests
+	$(OBJ_DIR)/eo-capture-tests
+	env -u GENICAM_ROOT_V3_4 -u GENICAM_ROOT $(IR_CAPTURE_TEST) $(abspath $(IR_MODULE))
+	env -u GENICAM_ROOT_V3_4 -u GENICAM_ROOT $(IR_CAPTURE_TEST)
+
+$(OBJ_DIR)/recording-tests: Tests/RecordingTests.cpp $(OBJ_DIR)/RunRecorder.o
+	$(CXX) $(filter-out -MMD -MP,$(CXXFLAGS)) $^ -o $@ $(LDFLAGS)
+
+$(OBJ_DIR)/tracking-tests: Tests/TrackingTests.cpp $(OBJ_DIR)/FrameProcessor.o $(OBJ_DIR)/TrackingSetup.o $(OBJ_DIR)/ClassicDetection.o $(OBJ_DIR)/AIControl.o $(OBJ_DIR)/EngineDetector.o $(OBJ_DIR)/EngineTemplates.o $(ENGINE_KERNEL_OBJS)
+	$(CXX) $(filter-out -MMD -MP,$(CXXFLAGS)) $^ -o $@ $(LDFLAGS)
+
+$(OBJ_DIR)/engine-tests: Tests/EngineTests.cpp $(OBJ_DIR)/EngineDetector.o $(OBJ_DIR)/EngineTemplates.o $(OBJ_DIR)/AIControl.o $(ENGINE_KERNEL_OBJS)
+	$(CXX) $(filter-out -MMD -MP,$(CXXFLAGS)) $^ -o $@ $(LDFLAGS)
+
+$(OBJ_DIR)/video-replay: Tests/VideoReplay.cpp $(OBJ_DIR)/FrameProcessor.o $(OBJ_DIR)/ClassicDetection.o $(OBJ_DIR)/EngineDetector.o $(OBJ_DIR)/EngineTemplates.o $(OBJ_DIR)/AIControl.o $(ENGINE_KERNEL_OBJS)
+	$(CXX) $(filter-out -MMD -MP,$(CXXFLAGS)) $^ -o $@ $(LDFLAGS)
+
+$(OBJ_DIR)/ir-reader-tests: Tests/IRFrameReaderTests.cpp $(OBJ_DIR)/IRFrameReader.o $(IR_TEST_MODULE)
+	$(CXX) $(filter-out -MMD -MP,$(CXXFLAGS)) $(filter-out $(IR_TEST_MODULE),$^) -o $@ $(IR_TEST_LIBS) $(LDFLAGS)
+
+$(OBJ_DIR)/eo-capture-tests: Tests/EOCaptureTests.cpp $(OBJ_DIR)/Camera.o $(OBJ_DIR)/IRFrameReader.o $(OBJ_DIR)/AIControl.o
+	$(CXX) $(filter-out -MMD -MP,$(CXXFLAGS)) $^ -o $@ $(LDFLAGS)
+
+# ============================================================
+# Pleora IR capture shared library
+# ============================================================
+
+$(OBJ_DIR)/ir-fixture/libEotsIRCapture.so: Tests/IRCaptureBackendFixture.cpp Inc/IRCaptureBackend.h | $(OBJ_DIR)
+	mkdir -p $(OBJ_DIR)/ir-fixture
+	$(CXX) $(filter-out -MMD -MP,$(CXXFLAGS)) -fPIC -shared $< -o $@ $(LDFLAGS)
+
+$(IR_CAPTURE_TEST): Tests/IRCaptureTests.cpp $(OBJ_DIR)/Camera.o $(OBJ_DIR)/IRFrameReader.o $(OBJ_DIR)/AIControl.o $(OBJ_DIR)/ir-fixture/libEotsIRCapture.so
+	$(CXX) $(filter-out -MMD -MP,$(CXXFLAGS)) $(filter-out $(OBJ_DIR)/ir-fixture/libEotsIRCapture.so,$^) -o $@ $(LDFLAGS)
+
+$(IR_MODULE): $(SRC_DIR)/IRCaptureBackend.cpp Inc/IRCaptureBackend.h | check-ebus
+	$(CXX) $(filter-out -MMD -MP,$(CXXFLAGS)) -fPIC -shared $< -o $@ $(EBUS_LIBS) $(LDFLAGS)
+
+# ============================================================
+# Clean
+# ============================================================
+
+clean:
+	rm -rf $(OBJ_DIR)
+	rm -f $(TARGET) $(IR_MODULE)
+
+# ============================================================
+# Dependencies
+# ============================================================
+
+-include $(DEPS)

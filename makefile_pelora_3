@@ -1,0 +1,382 @@
+#============================================================================
+# Name   : Makefile
+# Author : Bhavesh
+# Project: EotsIP
+#
+# CUDA 11.8 + TensorRT 8.5.3.1 + OpenCV GPU + cuDNN
+# FFmpeg + GStreamer + Mandatory Pleora eBUS SDK
+#============================================================================
+
+.DEFAULT_GOAL := all
+
+#============================================================================
+# Compilers
+#============================================================================
+
+CXX := g++
+NVXX := /usr/local/cuda-11.8/bin/nvcc
+
+#============================================================================
+# Architecture
+#============================================================================
+
+ARCH := $(shell uname -m)
+
+ifeq ($(ARCH),aarch64)
+    # NVIDIA Orin
+    CUDA_ARCH := sm_87
+    GLIB_INC := /usr/lib/aarch64-linux-gnu/glib-2.0/include
+
+else ifeq ($(ARCH),x86_64)
+    # AirGap PC
+    CUDA_ARCH := sm_86
+    GLIB_INC := /usr/lib/x86_64-linux-gnu/glib-2.0/include
+
+else
+    $(error Unsupported Architecture: $(ARCH))
+endif
+
+#============================================================================
+# SDK paths
+#============================================================================
+
+CUDA_HOME := /usr/local/cuda-11.8
+TENSORRT_HOME := /usr/local/TensorRT-8.5.3.1
+OPENCV_HOME := /usr/local/opencv4_GPU
+CUDNN_HOME := /usr/local/cudnn
+
+# Pleora eBUS SDK
+EBUS_HOME := /opt/pleora/ebus_sdk/Ubuntu-22.04-$(ARCH)
+
+EBUS_INC := $(EBUS_HOME)/include
+EBUS_LIB := $(EBUS_HOME)/lib
+
+#============================================================================
+# Directories and source files
+#============================================================================
+
+SRC_DIR := ./Src
+INC_DIR := ./Inc
+OBJ_DIR := ./Obj
+
+# Executable
+TARGET := ./Exe-EotsIP
+
+# All C++ and CUDA source files
+CPP_SRC_FILES := $(wildcard $(SRC_DIR)/*.cpp)
+CU_SRC_FILES := $(wildcard $(SRC_DIR)/*.cu)
+
+# Object files
+CPP_OBJ_FILES := $(patsubst $(SRC_DIR)/%.cpp,$(OBJ_DIR)/%.o,$(CPP_SRC_FILES))
+CU_OBJ_FILES := $(patsubst $(SRC_DIR)/%.cu,$(OBJ_DIR)/%.o,$(CU_SRC_FILES))
+
+ALL_OBJ_FILES := $(CPP_OBJ_FILES) $(CU_OBJ_FILES)
+
+# Dependency files
+DEPS_FILES := $(ALL_OBJ_FILES:.o=.d)
+
+#============================================================================
+# GCC compiler flags
+#============================================================================
+
+C_FLAGS := \
+    -g3 \
+    -Wall \
+    -MMD \
+    -MP \
+    -std=c++17 \
+    -Wno-deprecated-declarations \
+    -Wno-unused-result \
+    -Wno-maybe-uninitialized
+
+# Project headers
+C_FLAGS += -I$(INC_DIR)
+
+# CUDA
+C_FLAGS += -I$(CUDA_HOME)/include
+
+# TensorRT
+C_FLAGS += -I$(TENSORRT_HOME)/include
+
+# OpenCV GPU
+C_FLAGS += -I$(OPENCV_HOME)/include/opencv4
+
+# cuDNN
+C_FLAGS += -I$(CUDNN_HOME)/include
+
+# GStreamer
+C_FLAGS += \
+    -I/usr/include/glib-2.0 \
+    -I/usr/include/gstreamer-1.0 \
+    -I/usr/include/gstreamer-1.0/gst \
+    -I/usr/include/gstreamer-1.0/gst/app \
+    -I/usr/include/gstreamer-1.0/gst/rtsp \
+    -I/usr/include/gstreamer-1.0/gst/rtsp-server \
+    -I$(GLIB_INC)
+
+# Pleora eBUS
+C_FLAGS += \
+    -I$(EBUS_INC) \
+    -DEOTS_HAVE_EBUS=1 \
+    -DEOTS_EBUS_HOME=\"$(EBUS_HOME)\"
+
+# TensorRT enabled
+C_FLAGS += -DEOTS_HAVE_TENSORRT=1
+
+#============================================================================
+# NVCC compiler flags
+#============================================================================
+
+NVXX_FLAGS := \
+    -std=c++17 \
+    -arch=$(CUDA_ARCH) \
+    -O2 \
+    -lineinfo \
+    -MMD \
+    -MP \
+    -Xcompiler -fPIC \
+    -Xcompiler -g \
+    -I$(INC_DIR) \
+    -I$(CUDA_HOME)/include \
+    -I$(TENSORRT_HOME)/include \
+    -I$(OPENCV_HOME)/include/opencv4 \
+    -I$(CUDNN_HOME)/include \
+    -I$(EBUS_INC) \
+    -Xcudafe --diag_suppress=611
+
+#============================================================================
+# OpenCV GPU libraries
+#============================================================================
+
+OPENCV_LIBS := \
+    -lopencv_stitching \
+    -lopencv_aruco \
+    -lopencv_bgsegm \
+    -lopencv_bioinspired \
+    -lopencv_ccalib \
+    -lopencv_dnn_objdetect \
+    -lopencv_dnn_superres \
+    -lopencv_dpm \
+    -lopencv_highgui \
+    -lopencv_face \
+    -lopencv_freetype \
+    -lopencv_fuzzy \
+    -lopencv_hfs \
+    -lopencv_img_hash \
+    -lopencv_line_descriptor \
+    -lopencv_quality \
+    -lopencv_reg \
+    -lopencv_rgbd \
+    -lopencv_saliency \
+    -lopencv_shape \
+    -lopencv_stereo \
+    -lopencv_structured_light \
+    -lopencv_phase_unwrapping \
+    -lopencv_superres \
+    -lopencv_optflow \
+    -lopencv_surface_matching \
+    -lopencv_tracking \
+    -lopencv_datasets \
+    -lopencv_text \
+    -lopencv_dnn \
+    -lopencv_plot \
+    -lopencv_ml \
+    -lopencv_videostab \
+    -lopencv_videoio \
+    -lopencv_ximgproc \
+    -lopencv_video \
+    -lopencv_xobjdetect \
+    -lopencv_objdetect \
+    -lopencv_calib3d \
+    -lopencv_imgcodecs \
+    -lopencv_features2d \
+    -lopencv_flann \
+    -lopencv_xphoto \
+    -lopencv_photo \
+    -lopencv_imgproc \
+    -lopencv_core \
+    -lopencv_cudaimgproc \
+    -lopencv_cudaarithm \
+    -lopencv_cudawarping \
+    -lopencv_cudafilters \
+    -lopencv_cudafeatures2d \
+    -lopencv_cudabgsegm \
+    -lopencv_cudacodec
+
+#============================================================================
+# Pleora SDK library detection
+#============================================================================
+
+PV_SYSTEM_LIB := $(firstword $(wildcard \
+    $(EBUS_LIB)/libPvSystem.so \
+    $(EBUS_LIB)/libPvSystem.so.6.5))
+
+PV_BUFFER_LIB := $(firstword $(wildcard \
+    $(EBUS_LIB)/libPvBuffer.so \
+    $(EBUS_LIB)/libPvBuffer.so.6.5))
+
+#============================================================================
+# Pleora eBUS libraries
+#============================================================================
+
+PLEORA_LIBS := \
+    -Wl,--no-as-needed \
+    -Wl,--start-group \
+    $(PV_SYSTEM_LIB) \
+    $(PV_BUFFER_LIB) \
+    -lPvStream \
+    -lPvDevice \
+    -lPvBase \
+    -lPvGenICam \
+    -Wl,--end-group \
+    -Wl,--as-needed
+
+#============================================================================
+# Linker flags
+#============================================================================
+
+L_FLAGS := \
+    -pthread \
+    -lrt \
+    -L$(CUDA_HOME)/lib64 \
+    -L$(CUDNN_HOME)/lib \
+    -L$(TENSORRT_HOME)/lib \
+    -L$(OPENCV_HOME)/lib \
+    -L$(EBUS_LIB)
+
+# Runtime library paths
+L_FLAGS += \
+    -Wl,-rpath,$(CUDA_HOME)/lib64 \
+    -Wl,-rpath,$(CUDNN_HOME)/lib \
+    -Wl,-rpath,$(TENSORRT_HOME)/lib \
+    -Wl,-rpath,$(OPENCV_HOME)/lib \
+    -Wl,-rpath,$(EBUS_LIB)
+
+# OpenCV
+L_FLAGS += $(OPENCV_LIBS)
+
+# TensorRT, CUDA and cuDNN
+L_FLAGS += \
+    -lnvinfer \
+    -lnvonnxparser \
+    -lnvinfer_plugin \
+    -lcudart \
+    -lcudnn \
+    -lcuda
+
+# FFmpeg
+L_FLAGS += \
+    -lavformat \
+    -lavcodec \
+    -lswscale \
+    -lavutil \
+    -lswresample \
+    -lavdevice
+
+# GStreamer and curl
+L_FLAGS += \
+    -lcurl \
+    -lgstrtspserver-1.0 \
+    -lgstreamer-1.0 \
+    -lgobject-2.0 \
+    -lglib-2.0 \
+    -lgstapp-1.0 \
+    -lgstbase-1.0
+
+# Pleora
+L_FLAGS += $(PLEORA_LIBS)
+
+# Other libraries
+L_FLAGS += -lpthread -lrt -fopenmp -ldl
+
+#============================================================================
+# Mandatory Pleora SDK validation
+#============================================================================
+
+.PHONY: all clean check-ebus check-sdk run check
+
+check-ebus:
+	@test -d "$(EBUS_INC)" || { echo "ERROR: Pleora include directory not found: $(EBUS_INC)"; exit 1; }
+	@test -d "$(EBUS_LIB)" || { echo "ERROR: Pleora library directory not found: $(EBUS_LIB)"; exit 1; }
+	@test -f "$(EBUS_INC)/PvSystem.h" || { echo "ERROR: PvSystem.h not found"; exit 1; }
+	@test -n "$(PV_SYSTEM_LIB)" || { echo "ERROR: libPvSystem not found"; exit 1; }
+	@test -n "$(PV_BUFFER_LIB)" || { echo "ERROR: libPvBuffer not found"; exit 1; }
+	@for lib in PvStream PvDevice PvBase PvGenICam; do \
+	    ls "$(EBUS_LIB)/lib$$lib.so"* >/dev/null 2>&1 || { \
+	        echo "ERROR: lib$$lib not found"; exit 1; \
+	    }; \
+	done
+	@echo "Pleora eBUS SDK verified successfully"
+
+#============================================================================
+# SDK validation
+#============================================================================
+
+check-sdk: check-ebus
+	@test -x "$(NVXX)" || { echo "ERROR: nvcc not found: $(NVXX)"; exit 1; }
+	@test -f "$(TENSORRT_HOME)/include/NvInfer.h" || { echo "ERROR: TensorRT headers not found"; exit 1; }
+	@test -d "$(OPENCV_HOME)/include/opencv4" || { echo "ERROR: OpenCV GPU headers not found"; exit 1; }
+	@test -d "$(CUDNN_HOME)/include" || { echo "ERROR: cuDNN headers not found"; exit 1; }
+	@echo "CUDA, TensorRT, OpenCV GPU and cuDNN paths verified"
+
+#============================================================================
+# Default target
+#============================================================================
+
+all: check-sdk $(TARGET)
+
+#============================================================================
+# Link executable
+#============================================================================
+
+$(TARGET): $(ALL_OBJ_FILES) | check-sdk
+	$(CXX) -o $@ $(ALL_OBJ_FILES) $(L_FLAGS)
+
+#============================================================================
+# Compile C++ source files
+#============================================================================
+
+$(OBJ_DIR)/%.o: $(SRC_DIR)/%.cpp | $(OBJ_DIR) check-sdk
+	$(CXX) $(C_FLAGS) -c $< -o $@
+
+#============================================================================
+# Compile CUDA source files
+#============================================================================
+
+$(OBJ_DIR)/%.o: $(SRC_DIR)/%.cu | $(OBJ_DIR) check-sdk
+	$(NVXX) $(NVXX_FLAGS) -c $< -o $@
+
+#============================================================================
+# Create object directory
+#============================================================================
+
+$(OBJ_DIR):
+	@mkdir -p -m 775 $(OBJ_DIR)
+
+#============================================================================
+# Run executable
+#============================================================================
+
+run: $(TARGET)
+	./$(TARGET)
+
+#============================================================================
+# Check linked libraries
+#============================================================================
+
+check: $(TARGET)
+	ldd $(TARGET)
+
+#============================================================================
+# Clean
+#============================================================================
+
+clean:
+	rm -rf $(OBJ_DIR)
+	rm -f $(TARGET)
+
+#============================================================================
+# Dependency files
+#============================================================================
+
+-include $(DEPS_FILES)
